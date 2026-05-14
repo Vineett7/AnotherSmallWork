@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layout Design</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#dddddd;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Main Container */
+
+.main{
+    background:#f2f2f2;
+    margin:40px auto;
+    max-width:1200px;
+    border:1px solid #cfcfcf;
+}
+
+/* Top Header */
+
+.top{
+    background:#e87432;
+    text-align:center;
+    padding:25px 0;
+}
+
+.top h1{
+    color:white;
+    font-size:52px;
+    font-weight:bold;
+}
+
+/* Middle Section */
+
+.middle{
+    background:#082949;
+    margin:40px auto 20px;
+    max-width:1000px;
+    text-align:center;
+    padding:40px 30px;
+}
+
+/* Heading Box */
+
+.box-heading{
+    background:#eeeeee;
+    display:inline-block;
+    padding:10px 35px;
+    margin-bottom:25px;
+}
+
+.box-heading h2{
+    font-size:52px;
+    color:black;
+}
+
+/* Paragraph */
+
+.middle p{
+    color:white;
+    font-size:20px;
+    line-height:1.4;
+    max-width:850px;
+    margin:0 auto 35px;
+}
+
+/* Image */
+
+.middle img{
+    max-width:220px;
+    display:block;
+    margin:0 auto;
+}
+
+/* Bottom Section */
+
+.bottom{
+    background:#15698d;
+    text-align:center;
+    padding:25px 0;
+    margin-top:20px;
+}
+
+.bottom h1{
+    color:white;
+    font-size:52px;
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main">
+
+    <div class="top">
+        <h1>WELCOME</h1>
+    </div>
+
+    <div class="middle">
+
+        <div class="box-heading">
+            <h2>Heading 1</h2>
+        </div>
+
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            Maecenas porttitor congue massa. Fusce posuere, magna sed
+            pulvinar ultricies, purus lectus malesuada libero, sit amet
+            commodo magna eros quis urna.
+        </p>
+
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop" alt="image">
+
+    </div>
+
+    <div class="bottom">
+        <h1>Heading 2</h1>
+    </div>
+
+</div>
+
+</body>
+</html>
